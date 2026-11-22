@@ -4,10 +4,187 @@
  "source": "https://ameblo.jp/usuimaru-tatsu/",
  "period": [
   "2026-08-01",
-  "2026-11-20"
+  "2026-11-22"
  ],
- "updated": "2026-11-20",
+ "updated": "2026-11-22",
  "posts": [
+  {
+   "id": "12985312041",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985312041.html",
+   "date": "2026-11-22",
+   "time": "17:30",
+   "title": "午後マダイ",
+   "kind": "catch",
+   "slot": "午後",
+   "plan": "マダイ",
+   "planEstimated": false,
+   "catches": [
+    {
+     "fish": "マダイ",
+     "min": 2,
+     "max": 15,
+     "minKg": 0.3,
+     "maxKg": 1.0
+    }
+   ],
+   "others": [
+    "カサゴ",
+    "イシダイ",
+    "ベラ"
+   ],
+   "note": "浅場でポツリポツリ釣れて、流れ止まってからはダメでした🙂‍↕️💦",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261122/17/usuimaru-tatsu/fc/06/j/o0810108015844368677.jpg",
+    "https://stat.ameba.jp/user_images/20261122/17/usuimaru-tatsu/7a/f4/j/o1080081015844368681.jpg",
+    "https://stat.ameba.jp/user_images/20261122/17/usuimaru-tatsu/65/e6/j/o0810108015844368684.jpg",
+    "https://stat.ameba.jp/user_images/20261122/17/usuimaru-tatsu/15/a0/j/o0810108015844368686.jpg"
+   ],
+   "imageCount": 4,
+   "cancelled": false
+  },
+  {
+   "id": "12985282351",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985282351.html",
+   "date": "2026-11-22",
+   "time": "11:14",
+   "title": "サイズ良き",
+   "kind": "catch",
+   "slot": "午前",
+   "plan": "ヒラメ",
+   "planEstimated": false,
+   "catches": [
+    {
+     "fish": "ヒラメ",
+     "min": 0,
+     "max": 2,
+     "minKg": null,
+     "maxKg": null
+    }
+   ],
+   "others": [
+    "マハタ",
+    "カサゴ",
+    "キントキ"
+   ],
+   "note": "全員にいきませんでしたが、サイズ良くポツリポツリでした✨",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261122/11/usuimaru-tatsu/a3/3e/j/o0810108015844237740.jpg",
+    "https://stat.ameba.jp/user_images/20261122/11/usuimaru-tatsu/73/7b/j/o0949108015844237766.jpg",
+    "https://stat.ameba.jp/user_images/20261122/11/usuimaru-tatsu/ac/a3/j/o0989108015844237836.jpg",
+    "https://stat.ameba.jp/user_images/20261122/11/usuimaru-tatsu/9e/05/j/o0977108015844237884.jpg"
+   ],
+   "imageCount": 15,
+   "cancelled": false
+  },
+  {
+   "id": "12985212624",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985212624.html",
+   "date": "2026-11-21",
+   "time": "17:40",
+   "title": "PMマダイ",
+   "kind": "catch",
+   "slot": "午後",
+   "plan": "マダイ",
+   "planEstimated": false,
+   "catches": [
+    {
+     "fish": "マダイ",
+     "min": 2,
+     "max": 10,
+     "minKg": 0.3,
+     "maxKg": 1.3
+    }
+   ],
+   "others": [
+    "ハナダイ",
+    "クロダイ",
+    "カサゴ",
+    "マハタ",
+    "ヒラメ",
+    "ウマヅラ"
+   ],
+   "note": "浅場でアタリ多くポツポツ釣れました✨ ラストのゲスト大ビラは3,5キロでした！",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261121/17/usuimaru-tatsu/73/0c/j/o0905108015843984228.jpg",
+    "https://stat.ameba.jp/user_images/20261121/17/usuimaru-tatsu/b5/0d/j/o0810108015843984239.jpg",
+    "https://stat.ameba.jp/user_images/20261121/17/usuimaru-tatsu/36/6e/j/o0810108015843984246.jpg",
+    "https://stat.ameba.jp/user_images/20261121/17/usuimaru-tatsu/0e/6d/j/o0810108015843984254.jpg"
+   ],
+   "imageCount": 10,
+   "cancelled": false
+  },
+  {
+   "id": "12985180993",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985180993.html",
+   "date": "2026-11-21",
+   "time": "11:03",
+   "title": "ヒラメ",
+   "kind": "catch",
+   "slot": "午前",
+   "plan": "ヒラメ",
+   "planEstimated": false,
+   "catches": [
+    {
+     "fish": "ヒラメ",
+     "min": 0,
+     "max": 3,
+     "minKg": null,
+     "maxKg": null
+    }
+   ],
+   "others": [
+    "タチウオ",
+    "イナダ"
+   ],
+   "note": "浅場で型あり、単発ながらもトップ３枚は2名様✨ 明日も午前ヒラメ午後マダイで募集中です。",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261121/11/usuimaru-tatsu/d5/d6/j/o0933108015843831536.jpg",
+    "https://stat.ameba.jp/user_images/20261121/11/usuimaru-tatsu/71/85/j/o0810108015843831539.jpg",
+    "https://stat.ameba.jp/user_images/20261121/11/usuimaru-tatsu/33/f7/j/o0900108015843831546.jpg",
+    "https://stat.ameba.jp/user_images/20261121/11/usuimaru-tatsu/d3/95/j/o0892108015843831549.jpg"
+   ],
+   "imageCount": 10,
+   "cancelled": false
+  },
+  {
+   "id": "12985155358",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985155358.html",
+   "date": "2026-11-21",
+   "time": "06:53",
+   "title": "おはようございます",
+   "kind": "catch",
+   "slot": "午前",
+   "plan": "ヒラメ",
+   "planEstimated": false,
+   "catches": [],
+   "others": [
+    "ヒラメ"
+   ],
+   "note": "朝イチcatch！ 今日明日は午後からマダイ釣り募集中です。海はナギです。",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261121/06/usuimaru-tatsu/d4/a2/j/o0892108015843752059.jpg",
+    "https://stat.ameba.jp/user_images/20261121/06/usuimaru-tatsu/a7/13/j/o1080081015843752060.jpg"
+   ],
+   "imageCount": 2,
+   "cancelled": false
+  },
+  {
+   "id": "12985114592",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985114592.html",
+   "date": "2026-11-20",
+   "time": "20:00",
+   "title": "２０２７年の初出船について",
+   "kind": "notice",
+   "slot": null,
+   "plan": null,
+   "planEstimated": false,
+   "catches": [],
+   "others": [],
+   "note": "大原港は新年は１月２日(土)に初出船🇯🇵🎍 出船は例年通り7時頃。３日(日)、４日(月)は午前船のみ。５日(火)通常営業で午前午後募集中。６日(水)〜８日(金)は休業。９日(土)から通常営業です。",
+   "images": [],
+   "imageCount": 0,
+   "cancelled": false
+  },
   {
    "id": "12985089249",
    "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985089249.html",
