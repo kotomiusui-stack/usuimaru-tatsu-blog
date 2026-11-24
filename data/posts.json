@@ -4,10 +4,48 @@
  "source": "https://ameblo.jp/usuimaru-tatsu/",
  "period": [
   "2026-08-01",
-  "2026-11-22"
+  "2026-11-23"
  ],
- "updated": "2026-11-22",
+ "updated": "2026-11-25",
  "posts": [
+  {
+   "id": "12985393146",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985393146.html",
+   "date": "2026-11-23",
+   "time": "13:11",
+   "title": "浅場でゲストまじり好調に",
+   "kind": "catch",
+   "slot": "午前",
+   "plan": "ヒラメ",
+   "planEstimated": false,
+   "catches": [
+    {
+     "fish": "ヒラメ",
+     "min": 0,
+     "max": 5,
+     "minKg": 0.5,
+     "maxKg": 2.6
+    }
+   ],
+   "others": [
+    "マダイ",
+    "サワラ",
+    "マハタ",
+    "マゴチ",
+    "ニベ",
+    "ワカシ",
+    "ワラサ"
+   ],
+   "note": "浅場で美味ゲストまじり、ヒラメも良いサイズまじり数出ました🤩✨ トップの方は５枚でした🙆🏻‍♂️ 明日も募集中。明後日は午前ヒラメ午後マダイで募集中です。",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261123/13/usuimaru-tatsu/78/06/j/o0893108015844655798.jpg",
+    "https://stat.ameba.jp/user_images/20261123/13/usuimaru-tatsu/75/91/j/o0810108015844655799.jpg",
+    "https://stat.ameba.jp/user_images/20261123/13/usuimaru-tatsu/80/d2/j/o0810108015844655800.jpg",
+    "https://stat.ameba.jp/user_images/20261123/13/usuimaru-tatsu/fd/2e/j/o0810108015844655802.jpg"
+   ],
+   "imageCount": 20,
+   "cancelled": false
+  },
   {
    "id": "12985312041",
    "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985312041.html",
