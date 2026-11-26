@@ -4,10 +4,42 @@
  "source": "https://ameblo.jp/usuimaru-tatsu/",
  "period": [
   "2026-08-01",
-  "2026-11-23"
+  "2026-11-26"
  ],
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "posts": [
+  {
+   "id": "12985696800",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985696800.html",
+   "date": "2026-11-26",
+   "time": "13:02",
+   "title": "ヒラメ",
+   "kind": "catch",
+   "slot": "午前",
+   "plan": "ヒラメ",
+   "planEstimated": true,
+   "catches": [
+    {
+     "fish": "ヒラメ",
+     "min": 0,
+     "max": 3,
+     "minKg": 0.5,
+     "maxKg": 2.2
+    }
+   ],
+   "others": [
+    "マハタ"
+   ],
+   "note": "良いサイズもきましたが、凪で流れも悪くアタリ少なく。。💦",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261126/13/usuimaru-tatsu/21/f1/j/o0915108015845714370.jpg",
+    "https://stat.ameba.jp/user_images/20261126/13/usuimaru-tatsu/20/e1/j/o0894108015845714371.jpg",
+    "https://stat.ameba.jp/user_images/20261126/13/usuimaru-tatsu/82/75/j/o0966108015845714374.jpg",
+    "https://stat.ameba.jp/user_images/20261126/13/usuimaru-tatsu/06/b8/j/o0810108015845714380.jpg"
+   ],
+   "imageCount": 4,
+   "cancelled": false
+  },
   {
    "id": "12985393146",
    "url": "https://ameblo.jp/usuimaru-tatsu/entry-12985393146.html",
