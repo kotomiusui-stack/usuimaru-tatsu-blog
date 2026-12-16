@@ -4,16 +4,66 @@
  "source": "https://ameblo.jp/usuimaru-tatsu/",
  "period": [
   "2026-08-01",
-  "2026-12-13"
+  "2026-12-16"
  ],
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "posts": [
+  {
+   "id": "12987630255",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12987630255.html",
+   "date": "2026-12-16",
+   "time": "12:10",
+   "title": "AMヒラメ",
+   "kind": "catch",
+   "slot": "午前",
+   "plan": "ヒラメ",
+   "planEstimated": false,
+   "catches": [
+    {
+     "fish": "ヒラメ",
+     "min": 0,
+     "max": 2,
+     "minKg": 0.6,
+     "maxKg": 2.9
+    }
+   ],
+   "others": [
+    "サンパク",
+    "ワラサ"
+   ],
+   "note": "青物まじりアタリ少なく単発ながらも良いサイズもcatch！🤩",
+   "images": [
+    "https://stat.ameba.jp/user_images/20261216/11/usuimaru-tatsu/eb/6d/j/o0810108015852320698.jpg",
+    "https://stat.ameba.jp/user_images/20261216/11/usuimaru-tatsu/47/c3/j/o0889108015852320700.jpg",
+    "https://stat.ameba.jp/user_images/20261216/11/usuimaru-tatsu/d3/b0/j/o0855108015852320702.jpg",
+    "https://stat.ameba.jp/user_images/20261216/11/usuimaru-tatsu/cc/3f/j/o0810108015852320707.jpg"
+   ],
+   "imageCount": 9,
+   "cancelled": false
+  },
+  {
+   "id": "12987561238",
+   "url": "https://ameblo.jp/usuimaru-tatsu/entry-12987561238.html",
+   "date": "2026-12-15",
+   "time": "15:56",
+   "title": "明日は",
+   "kind": "notice",
+   "slot": null,
+   "plan": null,
+   "planEstimated": false,
+   "catches": [],
+   "others": [],
+   "note": "昨日今日と時化で出れず。。☔ 明日は出船予定です！よろしくお願いします！🙇🏻‍♂️",
+   "images": [],
+   "imageCount": 0,
+   "cancelled": true
+  },
   {
    "id": "12987356660",
    "url": "https://ameblo.jp/usuimaru-tatsu/entry-12987356660.html",
    "date": "2026-12-13",
    "time": "12:25",
-   "title": "AMヒラメNEW !",
+   "title": "AMヒラメ",
    "kind": "catch",
    "slot": "午前",
    "plan": "ヒラメ",
